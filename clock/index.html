@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102323">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./app.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png">
+<title>新竹天氣時鐘</title>
+<style>
+*{box-sizing:border-box} body{margin:0;padding:5vh 6vw 3vh;background:#102323;color:#e4f2e8;font:18px -apple-system,BlinkMacSystemFont,sans-serif}body.light{background:#eef4e9;color:#16332f}.top,footer{display:flex;justify-content:space-between;align-items:center}.top{padding-bottom:1rem;border-bottom:1px solid #63847d}button{font:inherit;background:transparent;color:inherit;border:1px solid #63847d;border-radius:8px;padding:.45em .7em;cursor:pointer}button:focus-visible{outline:2px solid currentColor;outline-offset:3px}.clock{text-align:center;padding:4vh 0 5vh}#date{font-size:4vw;margin:0}#time{font-weight:650;font-size:23vw;line-height:1.06;letter-spacing:-.08em;font-variant-numeric:tabular-nums;white-space:nowrap}#seconds{font-size:.26em;letter-spacing:0;margin-left:.38em}.weather{display:flex;align-items:stretch;border-top:1px solid #63847d;border-bottom:1px solid #63847d;padding:2vh 0}.current{width:29%;display:flex;flex-direction:column;justify-content:center}#temp{font-size:6vw;line-height:1.1}.forecast{flex:1;display:flex}.hour{flex:1;padding:.35em;text-align:center;border-left:1px solid #63847d;line-height:1.65}.hour strong{display:block;font-size:1.3em}footer{padding-top:2vh;font-size:.82em;flex-wrap:wrap;gap:.5em}a{color:inherit}.help{margin-top:1rem;line-height:1.6}.standalone #install{display:none}@media(max-width:600px) and (orientation:portrait){#date{font-size:6vw}#time{font-size:23vw}.clock{padding:9vh 0}.weather{display:block}.current{width:auto;margin-bottom:1rem}#temp{font-size:13vw}.hour:first-child{border-left:0}}
+</style></head><body>
+<header class="top"><span>新竹市</span><div><button id="theme" type="button">淺色</button> <button id="install" type="button" aria-controls="help" aria-expanded="false">加入主畫面</button></div></header>
+<main><section class="clock" aria-label="台灣時間"><p id="date"></p><div id="time"><span id="digits">--:--</span><span id="seconds"></span></div></section>
+<section class="weather" aria-label="新竹天氣"><div class="current"><strong id="temp">—</strong><span id="condition">載入天氣中</span></div><div class="forecast" id="forecast" aria-label="未來三小時預報"></div></section></main>
+<footer><span id="status" role="status"></span><a href="https://open-meteo.com/" target="_blank" rel="noopener">天氣資料 Open-Meteo</a></footer>
+<p class="help" id="help" hidden>用 Safari 開啟本頁，點「分享」→「加入主畫面」。如果看到「以網頁 App 開啟」，請開啟這個選項，再點「加入」。</p>
+<script src="./app.js"></script></body></html>
